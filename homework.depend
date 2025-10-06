@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1759774443 source:c:\users\raiya\documents\c_programs\cse115\hw\homework\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
